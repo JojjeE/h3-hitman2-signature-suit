@@ -3,4 +3,4 @@ Use the Hitman 2 signature suit instead of Hitman 3.
 
 ---
 
-`Jojje.H2SignatureSuit` v2.0.0, by Jojje. This README was automatically generated from the mod's manifest.
+`Jojje.H2SignatureSuit` v2.0.1, by Jojje. This README was automatically generated from the mod's manifest.

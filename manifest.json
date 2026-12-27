@@ -4,8 +4,8 @@
 	"name": "Hitman 2 Signature Suit",
 	"description": "Use the Hitman 2 signature suit instead of Hitman 3.",
 	"authors": ["Jojje"],
-	"version": "2.0.0",
-	"frameworkVersion": "3.0.2",
+	"version": "2.0.1",
+	"frameworkVersion": "3.0.7",
 	"url": "https://github.com/JojjeE/h3-hitman2-signature-suit",
 	"conditions": {
 		"supportedGames": ["h3"]
