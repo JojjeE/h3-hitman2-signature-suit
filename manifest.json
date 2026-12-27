@@ -124,7 +124,7 @@
 					]
 				}
 			],
-			"displayCondition": "mod_option(\"Jojje.H2SignatureSuit@1.3.1\", \"sig\") != Some(\"sig-dni\")"
+			"displayCondition": "mod_option(\"Jojje.H2SignatureSuit@2.0.1\", \"sig\") != Some(\"sig-dni\")"
 		},
 		{
 			"id": "variants-siggloves",
@@ -181,7 +181,7 @@
 					]
 				}
 			],
-			"displayCondition": "mod_option(\"Jojje.H2SignatureSuit@1.3.1\", \"siggloves\") != Some(\"siggloves-dni\")"
+			"displayCondition": "mod_option(\"Jojje.H2SignatureSuit@2.0.1\", \"siggloves\") != Some(\"siggloves-dni\")"
 		}
 	]
 }
